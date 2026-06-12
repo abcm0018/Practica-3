@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/videoconf/static/css/main.2bd14375.css",
+    "main.js": "/videoconf/static/js/main.5958cdfc.js",
+    "index.html": "/videoconf/index.html",
+    "main.2bd14375.css.map": "/videoconf/static/css/main.2bd14375.css.map",
+    "main.5958cdfc.js.map": "/videoconf/static/js/main.5958cdfc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2bd14375.css",
+    "static/js/main.5958cdfc.js"
+  ]
+}

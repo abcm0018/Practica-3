@@ -1,0 +1,176 @@
+.local-video-wrapper {
+  display: flex;
+}
+#localVideo {
+  height: 112px;
+  right: 0;
+  margin: 24px auto;
+  display: inline-block;
+  border-radius: 4px;
+}
+.video-wrapper {
+  height: 100vh;
+  background: #252839;
+  width: 100%;
+}
+#remoteVideo {
+  background: transparent;
+  margin: 0 auto;
+  display: block;
+  max-width: 100vw;
+  height: 100%;
+}
+#remoteVideo.hide {
+  display: none;
+}
+.video-wrapper .status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: greenyellow;
+  height: 100vh;
+}
+.share-screen-btn {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: transparent;
+  outline: none;
+  border: none;
+  box-shadow: 1px 1px 8px black;
+  border-radius: 50%;
+  background-color: #252839;
+  height: 64px;
+  width: 64px;
+}
+@media screen and (max-width: 480px) {
+  .video-wrapper {
+    position: relative;
+    max-width: 100vw;
+  }
+  #localVideo {
+    height: 80px;
+  }
+  #remoteVideo {
+    width: 100%;
+    height: auto;
+    margin-top: 20%;
+  }
+}
+@media screen and (orientation: landscape) {
+  #localVideo {
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin-left: 0px;
+    margin-top: 0px;
+  }
+}
+@media screen and (min-width: 768px) {
+  #localVideo {
+    margin-left: 32px;
+    margin-top: 12px;
+  }
+}
+.video-wrapper {
+  height: 100vh;
+  background: #252839;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.chat-panel {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  width: 320px;
+  max-height: 360px;
+  background: rgba(20, 22, 35, 0.95);
+  border-radius: 8px;
+  box-shadow: 1px 1px 8px black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.chat-header {
+  padding: 10px;
+  font-weight: bold;
+  background: #1b1e2f;
+  color: greenyellow;
+  text-align: center;
+}
+
+.chat-messages {
+  padding: 10px;
+  height: 220px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.chat-message {
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  word-break: break-word;
+}
+
+.own-message {
+  background: rgba(173, 255, 47, 0.22);
+  text-align: right;
+  margin-left: 40px;
+}
+
+.remote-message {
+  background: rgba(255, 255, 255, 0.12);
+  text-align: left;
+  margin-right: 40px;
+}
+
+.chat-form {
+  display: flex;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.chat-form input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+  background: #252839;
+  color: white;
+}
+
+.chat-form input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.chat-form button {
+  border: none;
+  padding: 10px 14px;
+  background: greenyellow;
+  color: #252839;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chat-form button:hover {
+  opacity: 0.9;
+}
+
+@media screen and (max-width: 480px) {
+  .chat-panel {
+    left: 12px;
+    right: 12px;
+    bottom: 96px;
+    width: auto;
+    max-height: 260px;
+  }
+
+  .chat-messages {
+    height: 140px;
+  }
+}
